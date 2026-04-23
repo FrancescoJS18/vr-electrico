@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Eléctrico — Entorno Virtual Inmersivo</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <nav>
+        <div class="nav-logo">Ingeneria de SIstemas</div>
+        <ul class="nav-links">
+            <li><a href="#problema">PROBLEMA</a></li>
+            <li><a href="#solucion">OBJETIVOS</a></li>
+            <li><a href="#ia">SOLUCIÓN PROPUESTA</a></li>
+            <li><a href="#tecnologias">IMPACTO</a></li>
+            <li><a href="#referencias">REFS</a></li>
+        </ul>
+    </nav>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-grid-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                PROYECTO ACADÉMICO — INGENIERÍA DE SISTEMAS
+            </div>
+
+            <h1 class="hero-title">
+                SIMULACIÓN VIRTUAL PARA<br>
+                <span class="accent">INSTALACIONES ELÉCTRICAS</span>
+            </h1>
+
+            <div class="hero-subtitle-main">
+                Capacitación en Instalaciones Eléctricas
+            </div>
+
+            <p class="hero-desc">
+                Propuesta de simulación virtual interactiva desarrollada en Unity para la capacitación segura en
+                instalaciones eléctricas, aplicable en institutos y universidades del Perú.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#solucion" class="btn-primary">VER PROYECTO</a>
+                <a href="#ia" class="btn-secondary">EXPLORAR SIMULACIÓN</a>
+            </div>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-num">360°</span>
+                <span class="stat-label">ENTORNO INMERSIVO</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">0</span>
+                <span class="stat-label">RIESGO FÍSICO</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">4</span>
+                <span class="stat-label">MÓDULOS DE IA</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-num">RT</span>
+                <span class="stat-label">EVALUACIÓN REAL-TIME</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ PROBLEMA ═══ -->
+    <section id="problema">
+        <div class="problema-inner">
+            <div class="reveal-left">
+                <div class="section-tag">// DIAGNÓSTICO</div>
+                <h2 class="section-title">El problema de la<br><span
+                        style="color:var(--electric)">capacitación<br>tradicional</span></h2>
+                <p class="section-desc">
+                    En muchos institutos y universidades del Perú, la enseñanza de instalaciones eléctricas enfrenta
+                    limitaciones que afectan directamente la calidad del aprendizaje.
+                </p>
+                <br><br>
+                <div class="danger-stats">
+                    <div>
+                        <span class="stat-danger">73%</span>
+                        <div class="stat-danger-label">de accidentes laborales eléctricos ocurren durante entrenamiento
+                            práctico</div>
+                    </div>
+                    <div>
+                        <span class="stat-danger" style="color:#ffaa00;text-shadow:0 0 30px rgba(255,170,0,0.6)">S/ 300
+                            - S/ 800 </span>
+                        <div class="stat-danger-label">costo promedio anual en equipos y materiales para prácticas</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="risk-cards reveal-right">
+                <div class="risk-card">
+                    <div class="risk-icon">⚡</div>
+                    <div class="risk-info">
+                        <h3>RIESGO DE ACCIDENTES</h3>
+                        <p>La manipulación directa de equipos eléctricos energizados genera un alto potencial de
+                            electrocución, quemaduras eléctricas y arco eléctrico durante las prácticas de laboratorio.
+                        </p>
+                    </div>
+                </div>
+                <div class="risk-card">
+                    <div class="risk-icon">💰</div>
+                    <div class="risk-info">
+                        <h3>ALTO COSTO OPERATIVO</h3>
+                        <p>El mantenimiento de tableros reales, cables, medidores y herramientas especializadas implica
+                            una inversión continua que muchas instituciones no pueden sostener.</p>
+                    </div>
+                </div>
+                <div class="risk-card">
+                    <div class="risk-icon">📉</div>
+                    <div class="risk-info">
+                        <h3>LIMITADA PRÁCTICA REAL</h3>
+                        <p>La escasez de equipos, tiempo de laboratorio restringido y falta de escenarios de falla
+                            controlados impiden que los estudiantes adquieran experiencia suficiente antes de trabajar
+                            en campo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SOLUCIÓN ═══ -->
+    <section id="solucion">
+        <div class="solucion-inner">
+            <div class="solucion-header reveal">
+                <div class="section-tag">// OBJETIVOS DEL PROYECTO</div>
+                <h2 class="section-title">Entorno Virtual 3D<br><span style="color:var(--electric)">Completamente
+                        Inmersivo</span></h2>
+                <p class="section-desc" style="margin:0 auto">
+                    ¿Que busca este proyecto?
+                </p>
+            </div>
+
+            <div class="vr-scene reveal">
+                <div class="vr-glow-ring"></div>
+                <div class="vr-glow-ring"></div>
+                <div class="vr-glow-ring"></div>
+
+                <div class="floating-cards">
+                    <div class="float-card c1">INTERACCIÓN INSTANTANEA</div>
+                    <div class="float-card c2">COMPORTA ELECTRICO REALISTA</div>
+                    <div class="float-card c3">ENTORNO DINAMICO</div>
+                    <div class="float-card c4">MODO MULTIJUGADOR</div>
+                </div>
+
+                <!-- VR HEADSET SVG -->
+                <div class="vr-headset-container">
+                    <svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Headset body -->
+                        <rect x="40" y="60" width="240" height="120" rx="30" fill="#08152b" stroke="#00d4ff"
+                            stroke-width="1.5" />
+                        <!-- Glow overlay -->
+                        <rect x="40" y="60" width="240" height="120" rx="30" fill="url(#glowGrad)" opacity="0.3" />
+                        <!-- Left lens -->
+                        <ellipse cx="115" cy="120" rx="50" ry="45" fill="#020c1b" stroke="#00d4ff" stroke-width="1.5" />
+                        <ellipse cx="115" cy="120" rx="40" ry="35" fill="#001525" stroke="#0057ff" stroke-width="1" />
+                        <ellipse cx="115" cy="120" rx="30" ry="25" fill="url(#lensGrad1)" />
+                        <!-- Right lens -->
+                        <ellipse cx="205" cy="120" rx="50" ry="45" fill="#020c1b" stroke="#00d4ff" stroke-width="1.5" />
+                        <ellipse cx="205" cy="120" rx="40" ry="35" fill="#001525" stroke="#0057ff" stroke-width="1" />
+                        <ellipse cx="205" cy="120" rx="30" ry="25" fill="url(#lensGrad2)" />
+                        <!-- Lens bridge -->
+                        <rect x="163" y="110" width="10" height="20" rx="5" fill="#0c1a2e" stroke="#00d4ff"
+                            stroke-width="1" />
+                        <!-- Top strap -->
+                        <path d="M80 60 C80 30 240 30 240 60" stroke="#00d4ff" stroke-width="1.5" fill="none"
+                            stroke-dasharray="4 3" />
+                        <!-- Side straps -->
+                        <line x1="40" y1="100" x2="10" y2="120" stroke="#00d4ff" stroke-width="1.5"
+                            stroke-dasharray="3 3" />
+                        <line x1="280" y1="100" x2="310" y2="120" stroke="#00d4ff" stroke-width="1.5"
+                            stroke-dasharray="3 3" />
+                        <!-- Lens reflections -->
+                        <ellipse cx="102" cy="108" rx="8" ry="5" fill="rgba(0,212,255,0.15)"
+                            transform="rotate(-20 102 108)" />
+                        <ellipse cx="192" cy="108" rx="8" ry="5" fill="rgba(0,212,255,0.15)"
+                            transform="rotate(-20 192 108)" />
+                        <!-- Status LEDs -->
+                        <circle cx="58" cy="75" r="3" fill="#00ffcc">
+                            <animate attributeName="opacity" values="1;0.2;1" dur="1.5s" repeatCount="indefinite" />
+                        </circle>
+                        <circle cx="68" cy="75" r="3" fill="#00d4ff">
+                            <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+                        </circle>
+                        <!-- Electric effect inside lenses -->
+                        <g opacity="0.6">
+                            <path d="M100 115 L110 108 L106 120 L120 112" stroke="#00ffcc" stroke-width="1.5"
+                                fill="none">
+                                <animate attributeName="opacity" values="0.6;1;0.6" dur="0.5s"
+                                    repeatCount="indefinite" />
+                            </path>
+                            <path d="M190 115 L200 108 L196 120 L210 112" stroke="#00ffcc" stroke-width="1.5"
+                                fill="none">
+                                <animate attributeName="opacity" values="0.6;1;0.6" dur="0.5s" begin="0.25s"
+                                    repeatCount="indefinite" />
+                            </path>
+                        </g>
+                        <!-- Defs -->
+                        <defs>
+                            <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.3" />
+                                <stop offset="100%" stop-color="#00d4ff" stop-opacity="0" />
+                            </radialGradient>
+                            <radialGradient id="lensGrad1" cx="40%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#003366" />
+                                <stop offset="100%" stop-color="#000a15" />
+                            </radialGradient>
+                            <radialGradient id="lensGrad2" cx="60%" cy="40%" r="60%">
+                                <stop offset="0%" stop-color="#003366" />
+                                <stop offset="100%" stop-color="#000a15" />
+                            </radialGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="solution-features">
+                <div class="sol-card reveal" style="transition-delay:0.1s">
+                    <div class="sol-card-num">MOD — 01</div>
+                    <div class="sol-card-icon">🎮</div>
+                    <h3>Diseñar un entorno virtual básico</h3>
+                    <p>Crear una escena 3D en Unity que represente un laboratorio eléctrico simple, con elementos
+                        interactivos como interruptores, cables y focos.</p>
+                </div>
+                <div class="sol-card reveal" style="transition-delay:0.2s">
+                    <div class="sol-card-num">MOD — 02</div>
+                    <div class="sol-card-icon">🦾</div>
+                    <h3>Eliminar el riesgo físico</h3>
+                    <p>Permitir que el estudiante realice conexiones, cometa errores y aprenda de ellos en un entorno
+                        completamente seguro, sin riesgo de electrocución.</p>
+                </div>
+                <div class="sol-card reveal" style="transition-delay:0.3s">
+                    <div class="sol-card-num">MOD — 03</div>
+                    <div class="sol-card-icon">🏗️</div>
+                    <h3>Mejorar el aprendizaje práctico</h3>
+                    <p>Ofrecer retroalimentación inmediata con mensajes como "Conexión correcta" o "Error en el
+                        circuito", facilitando el aprendizaje autónomo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ IA ═══ -->
+    <section id="ia">
+        <div class="ia-inner">
+            <div class="ia-header reveal">
+                <div class="section-tag">// PROPUESTA</div>
+                <h2 class="section-title">La Solución <br><span style="color:var(--electric)">Propuesta</span></h2>
+                <p class="section-desc" style="margin:0 auto">
+                    Un simulador básico en Unity que permite al estudiante practicar instalaciones eléctricas de forma
+                    interactiva y segura, sin necesidad de equipos físicos.
+                </p>
+            </div>
+
+            <div class="ia-grid reveal">
+                <div class="ia-card" style="border-right:1px solid var(--border);border-bottom:1px solid var(--border)">
+                    <span class="ia-card-icon">🧪</span>
+                    <div class="ia-card-tag">MÓDULO_01 // ESCENARIO 3D</div>
+                    <h3>Laboratorio Virtual</h3>
+                    <p>Simulación de un entorno técnico en Unity con iluminación realista y elementos eléctricos
+                        básicos.</p>
+                    <ul class="ia-features">
+                        <li>Modelado de sala técnica</li>
+                        <li>Tableros eléctricos 3D</li>
+                        <li>Iluminación realista</li>
+                        <li>Entorno controlado de práctica</li>
+                    </ul>
+                </div>
+
+                <div class="ia-card" style="border-bottom:1px solid var(--border)">
+                    <span class="ia-card-icon">🔌</span>
+                    <div class="ia-card-tag">MÓDULO_02 // INTERACCIÓN</div>
+                    <h3>Componentes Interactivos</h3>
+                    <p>Elementos eléctricos manipulables que permiten simular conexiones reales dentro del entorno
+                        virtual.</p>
+                    <ul class="ia-features">
+                        <li>Interruptores funcionales</li>
+                        <li>Conexión de cables</li>
+                        <li>Focos indicadores</li>
+                        <li>Simulación de circuitos</li>
+                    </ul>
+                </div>
+
+                <div class="ia-card" style="border-right:1px solid var(--border)">
+                    <span class="ia-card-icon">🖱️</span>
+                    <div class="ia-card-tag">MÓDULO_03 // CONTROL</div>
+                    <h3>Interacción del Usuario</h3>
+                    <p>El usuario manipula objetos mediante clics y arrastre para construir conexiones eléctricas.</p>
+                    <ul class="ia-features">
+                        <li>Drag & drop de cables</li>
+                        <li>Selección de objetos</li>
+                        <li>Interacción intuitiva</li>
+                        <li>Scripts en C#</li>
+                    </ul>
+                </div>
+
+                <div class="ia-card">
+                    <span class="ia-card-icon">✅</span>
+                    <div class="ia-card-tag">MÓDULO_04 // VALIDACIÓN</div>
+                    <h3>Validación Automática</h3>
+                    <p>El sistema evalúa cada acción del usuario y responde con retroalimentación inmediata.</p>
+                    <ul class="ia-features">
+                        <li>Mensajes en tiempo real</li>
+                        <li>Errores en rojo</li>
+                        <li>Correcto en verde</li>
+                        <li>Feedback educativo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ TECNOLOGÍAS ═══ -->
+    <section id="tecnologias">
+        <div class="tech-inner">
+            <div class="tech-header reveal">
+                <div class="section-tag">// Impacto Esperado</div>
+                <h2 class="section-title">Beneficios Concretos <br><span style="color:var(--electric)">para la educación técnica</span></h2>
+                <p class="section-desc" style="margin:0 auto">
+                    Aunque es un prototipo básico, su aplicación en institutos técnicos del Perú podría generar un impacto real en cómo se enseñan las instalaciones eléctricas.
+                </p>
+            </div>
+
+            <div class="arch-diagram reveal">
+                <div class="arch-title">// ARQUITECTURA DEL SISTEMA VR-IA</div>
+                <div class="arch-layers">
+                    <div class="arch-layer" style="border-color:#00d4ff">
+                        <span class="arch-layer-label" style="color:#00d4ff">Seguridad en el aprendizaje</span>
+                        <div class="arch-items">
+                            <span class="arch-item" style="color:#00d4ff">Los estudiantes pueden cometer errores sin riesgo de accidentes. El entorno virtual permite experimentar libremente con configuraciones eléctricas.</span>
+                        </div>
+                    </div>
+                    <div class="arch-layer" style="border-color:#00ffcc">
+                        <span class="arch-layer-label" style="color:#00ffcc">Reducción de costos</span>
+                        <div class="arch-items">
+                            <span class="arch-item" style="color:#00ffcc">Una vez desarrollado, el simulador puede usarse sin costo de materiales por práctica, eliminando la necesidad de equipos físicos repetibles.</span>
+                        </div>
+                    </div>
+                    <div class="arch-layer" style="border-color:#0057ff">
+                        <span class="arch-layer-label" style="color:#0057ff">Práctica ilimitada</span>
+                        <div class="arch-items">
+                            <span class="arch-item" style="color:#0057ff">Sin restricciones de turno de laboratorio. El estudiante puede practicar desde cualquier PC con Windows, a cualquier hora del día.</span>
+                        </div>
+                    </div>
+                    <div class="arch-layer" style="border-color:#ff8800">
+                        <span class="arch-layer-label" style="color:#ff8800">Aplicable en Perú</span>
+                        <div class="arch-items">
+                            <span class="arch-item" style="color:#ff8800">Diseñado para institutos con recursos limitados. Solo requiere una PC básica, sin hardware adicional ni conexión a internet constante.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ REFERENCIAS ═══ -->
+    <section id="referencias">
+        <div class="ref-inner">
+            <div class="ref-header reveal">
+                <div class="section-tag">// MARCO TEÓRICO</div>
+                <h2 class="section-title">Referencias<br><span style="color:var(--electric)">Académicas</span></h2>
+                <p class="section-desc" style="margin:0 auto">
+                    Fundamentación científica basada en artículos indexados, estándares internacionales y proyectos de
+                    investigación previos en VR educativa e ingeniería eléctrica.
+                </p>
+            </div>
+
+            <div class="ref-list reveal">
+                <div class="ref-item">
+                    <div class="ref-num">[01]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Radianti, J., Majchrzak, T. A., Fromm, J., & Wohlgenannt, I.</div>
+                        <div class="ref-title">A systematic review of immersive virtual reality applications for higher
+                            education: Design elements, lessons learned, and research agenda</div>
+                        <div class="ref-source">Computers & Education, 147, 103778. (2020) — DOI:
+                            10.1016/j.compedu.2019.103778</div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[02]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Merchant, Z., Goetz, E. T., Cifuentes, L., Keeney-Kennicutt, W., &
+                            Davis, T. J.</div>
+                        <div class="ref-title">Effectiveness of virtual reality-based instruction on students' learning
+                            outcomes in K-12 and higher education: A meta-analysis</div>
+                        <div class="ref-source">Computers & Education, 70, 29–40. (2014) — DOI:
+                            10.1016/j.compedu.2013.07.033</div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[03]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Bacca, J., Baldiris, S., Fabregat, R., Graf, S., & Kinshuk</div>
+                        <div class="ref-title">Augmented Reality Trends in Education: A Systematic Review of Research
+                            and Applications</div>
+                        <div class="ref-source">Journal of Educational Technology & Society, 17(4), 133–149. (2014)
+                        </div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[04]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Freina, L., & Ott, M.</div>
+                        <div class="ref-title">A Literature Review on Immersive Virtual Reality in Education: State of
+                            the Art and Perspectives</div>
+                        <div class="ref-source">eLearning & Software for Education Conference, Bucharest. (2015)</div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[05]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">National Fire Protection Association (NFPA)</div>
+                        <div class="ref-title">NFPA 70E: Standard for Electrical Safety in the Workplace — Safety
+                            requirements for prevention of electric shock, arc flash, and arc blast</div>
+                        <div class="ref-source">NFPA 70E, 2021 Edition. Quincy, MA: National Fire Protection Association
+                        </div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[06]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Chen, Y., Wang, Q., Chen, H., Song, X., Tang, H., & Tian, M.</div>
+                        <div class="ref-title">An overview of augmented reality technology in electrical engineering
+                            education</div>
+                        <div class="ref-source">Journal of Physics: Conference Series, 1168(3), 032083. (2019) — IOP
+                            Publishing</div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[07]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">Luckin, R., Holmes, W., Griffiths, M., & Forcier, L. B.</div>
+                        <div class="ref-title">Intelligence Unleashed: An Argument for AI in Education</div>
+                        <div class="ref-source">Pearson Education. London: UCL Knowledge Lab. (2016)</div>
+                    </div>
+                </div>
+                <div class="ref-item">
+                    <div class="ref-num">[08]</div>
+                    <div class="ref-content">
+                        <div class="ref-authors">IEEE Std 1100-2005</div>
+                        <div class="ref-title">IEEE Recommended Practice for Powering and Grounding Electronic Equipment
+                            — Emerald Book</div>
+                        <div class="ref-source">IEEE Standards Association. (2005) — DOI: 10.1109/IEEESTD.2006.99380
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo">VR // ELÉCTRICO</div>
+        <div class="footer-subtitle">DISEÑO E IMPLEMENTACIÓN DE UN ENTORNO VIRTUAL INMERSIVO PARA LA CAPACITACIÓN EN
+            INSTALACIONES ELÉCTRICAS</div>
+        <div class="footer-line"></div>
+        <div class="footer-copy">PROYECTO ACADÉMICO — FACULTAD DE INGENIERÍA  © 2026 — TODOS LOS DERECHOS
+            RESERVADOS</div>
+    </footer>
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
